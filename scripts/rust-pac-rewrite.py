@@ -441,7 +441,10 @@ def verify_tail_call_br(
     if cur < sym_start:
         if 0 <= tracked <= 7:
             return 'leaf_arg'
-        if 'OUTLINED_FUNCTION_' in sym_name and 0 <= tracked <= 17:
+        # A MachineOutliner thunk ends a sequence that ended in `blr Xn` with `br Xn` (the caller `bl`s the outlined function, so
+        # the branch returns to it): Xn is whatever register the caller held the pointer in, a callee-saved one (x19..x28) too.
+        # x18 is the platform register; x29/x30 are never call targets here.
+        if 'OUTLINED_FUNCTION_' in sym_name and (0 <= tracked <= 17 or 19 <= tracked <= 28):
             return 'outlined_tail_call'
     return None
 
