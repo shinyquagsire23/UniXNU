@@ -48,6 +48,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0014-runtime-m65-compact-descriptor-pool-and-slabs.patch',
     '0096-consumer-worker-start.patch',
     '0097-rate-map-passes.patch',
+    '0098-rate-map-tile-granularity.patch',
 ]]
 
 
