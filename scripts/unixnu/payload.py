@@ -189,6 +189,14 @@ def build(ctx, kernel=None):
     payloads = stage / 'EFI/UniXNU/Payloads'
     payloads.mkdir(parents=True)
     shutil.copyfile(kernel, payloads / 'kernel.macho')
+    # Device patches of the payload's copy of the kernel: board.toml [payload] kernel_patch_tools, each [SCRIPT, ARGS...] with
+    # SCRIPT in the device repository, run as `python3 SCRIPT KERNEL ARGS...` ({root}, {tree}, {device} and {out} expand in ARGS). A tool
+    # must leave the kernel's own __text alone: the source corecrypto POST HMAC below covers it.
+    for patch in spec.get('kernel_patch_tools', []):
+        tool_path, *tool_args = patch
+        run(['python3', ctx.device / tool_path, payloads / 'kernel.macho',
+             *[str(arg).format(root=ctx.root, tree=ctx.tree, device=ctx.device, out=ctx.work) for arg in tool_args]],
+            cwd=ctx.tree, log_file=ctx.logs / 'payload-kernel-patch.log')
     # The entry probe (stage bars, optional reset) is wanted with either setting; the panic screen is only one part of it.
     if spec.get('panic_screen') or spec.get('entry_probe_reset_delay'):
         probe = (['--reset-delay', str(int(spec['entry_probe_reset_delay']))]
