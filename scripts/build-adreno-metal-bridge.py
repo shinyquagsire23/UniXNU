@@ -52,6 +52,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0099-render-draw-input-site.patch',
     '0100-render-amplification-count.patch',
     '0101-imageblocks-and-tile-pipelines.patch',
+    '0102-compute-states-for-indirect-buffers.patch',
 ]]
 
 
