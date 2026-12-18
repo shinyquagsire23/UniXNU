@@ -50,6 +50,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0097-rate-map-passes.patch',
     '0098-rate-map-tile-granularity.patch',
     '0099-render-draw-input-site.patch',
+    '0100-render-amplification-count.patch',
 ]]
 
 
