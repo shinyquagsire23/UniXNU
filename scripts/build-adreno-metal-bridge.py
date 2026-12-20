@@ -55,6 +55,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0102-compute-states-for-indirect-buffers.patch',
     '0103-fetched-attachment-causes-and-flat-array-reads.patch',
     '0104-arrayed-framebuffer-fetch.patch',
+    '0105-specialized-aggregates-and-partial-imageblock-outputs.patch',
 ]]
 
 
