@@ -57,6 +57,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0104-arrayed-framebuffer-fetch.patch',
     '0105-specialized-aggregates-and-partial-imageblock-outputs.patch',
     '0106-reflection-opaque-argument-buffer-pointers.patch',
+    '0107-specialized-function-reflection.patch',
 ]]
 
 
