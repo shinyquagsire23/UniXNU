@@ -62,6 +62,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0109-reflection-void-pointers-and-unlinked-calls.patch',
     '0110-visible-function-arguments.patch',
     '0111-gated-arguments-in-function-reflection.patch',
+    '0112-larger-module-constant-data.patch',
 ]]
 
 
