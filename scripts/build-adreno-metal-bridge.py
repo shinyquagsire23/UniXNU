@@ -67,6 +67,8 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0114-unsupplied-constants-in-static-initializers.patch',
     '0115-mipmaps-through-an-srgb-view.patch',
     '0116-constant-samplers-that-branches-merge.patch',
+    '0117-arrays-over-a-buffer.patch',
+    '0118-vertex-amplification-as-draws.patch',
 ]]
 
 
