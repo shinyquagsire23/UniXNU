@@ -66,6 +66,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0113-merged-structs-of-pointers.patch',
     '0114-unsupplied-constants-in-static-initializers.patch',
     '0115-mipmaps-through-an-srgb-view.patch',
+    '0116-constant-samplers-that-branches-merge.patch',
 ]]
 
 
