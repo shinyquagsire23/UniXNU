@@ -57,6 +57,7 @@ fastboot flash boot_a boot-8gb.img
 | [Lenovo Legion Y700 Gen 2 \(2023, TB320FC\)](/zh/devices/models/asphalt) | asphalt | SM8475 | 1 |
 | [Nothing Phone \(3a\)](/zh/devices/models/asteroids) | asteroids | SM7635 | 2 |
 | [OnePlus Ace 3 PJE110](/zh/devices/models/aston) | aston | SM8550 | 2 |
+| [XREAL Aura Android XR 主机](/zh/devices/models/axrpuck) | axrpuck | niobe | 1 |
 | [Xiaomi MIX Fold 3](/zh/devices/models/babylon) | babylon | SM8550 | 1 |
 | [BBK/EEBBK A2, X2 and X2P tablet \(ums512\_1h190, Unisoc T610 / UMS512 SharkL5Pro\)](/zh/devices/models/bbk-a2) | bbk-a2 | UMS512 | 1 |
 | [Legion Y900 11 — single-core XNU early boot](/zh/devices/models/beryl) | beryl | MT6991 | 1 |

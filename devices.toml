@@ -344,6 +344,21 @@ components = ["ArmDTPlatform", "ArmCpu", "XnuPrelink", "DarwinBoot", "ShengPrefl
 record_state = "available"
 
 [[device]]
+name = "axrpuck"
+repository = "shinyquagsire23/UniXNU-axrpuck"
+title = "XREAL Aura Android XR puck (axrpuck)"
+title_zh = "XREAL Aura Android XR 主机（axrpuck）"
+format = 2
+legacy_page = "link"
+repository_id = 1506600328
+revision = "84ba62b2aa0681bcf89ccf766397c1457901e69e"
+board = "axrpuck"
+soc = "niobe"
+os_profile = "visionos-27.2.1-24N124"
+components = ["ArmDTPlatform", "ArmCpu", "XnuPrelink", "DarwinBoot", "GopFramebuffer", "AppleKeyStoreState", "SoftwareAES"]
+record_state = "available"
+
+[[device]]
 name = "babylon"
 repository = "niuzicheng666-source/UniXNU-sheng"
 title = "Xiaomi MIX Fold 3"

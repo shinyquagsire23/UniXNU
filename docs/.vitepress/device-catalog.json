@@ -65,6 +65,11 @@
     "title_zh": "aston"
   },
   {
+    "name": "models/axrpuck",
+    "title": "axrpuck",
+    "title_zh": "axrpuck"
+  },
+  {
     "name": "models/babylon",
     "title": "babylon",
     "title_zh": "babylon"
