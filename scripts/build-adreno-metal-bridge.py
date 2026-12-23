@@ -69,6 +69,8 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0116-constant-samplers-that-branches-merge.patch',
     '0117-arrays-over-a-buffer.patch',
     '0118-vertex-amplification-as-draws.patch',
+    '0119-render-into-textures-without-the-usage.patch',
+    '0120-depth-textures-take-the-attachment-usage.patch',
 ]]
 
 
