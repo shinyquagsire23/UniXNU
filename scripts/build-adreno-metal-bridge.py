@@ -71,6 +71,7 @@ PATCHES = [ROOT / 'drivers/AdrenoMetal/bridge/patches' / name for name in [
     '0118-vertex-amplification-as-draws.patch',
     '0119-render-into-textures-without-the-usage.patch',
     '0120-depth-textures-take-the-attachment-usage.patch',
+    '0121-read-back-textures-without-the-usage.patch',
 ]]
 
 
